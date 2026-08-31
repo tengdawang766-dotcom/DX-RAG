@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+node_modules/
+.next/
+dist/
+build/
+
+# 数据目录
+chroma_db/
+uploads/
+backend/uploads/*
+backend/chroma_db/*
+!backend/uploads/.gitkeep
+!backend/chroma_db/.gitkeep
+
+# 日志文件
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
